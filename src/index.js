@@ -1,13 +1,23 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import React from "react";
+import ReactDOM from "react-dom/client";
+import "./index.css";
+import App from "./App";
+import reportWebVitals from "./reportWebVitals";
+import Hook_ControlledButtonState from "./Counter";
+import EmojiCounter from "./EmojiCounter";
+import MoodWeatherWidget from "./MoodWeatherWidget";
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <React.StrictMode>
-    <App />
+    {/* <App /> */}
+    {/* <Hook_ControlledButtonState />
+    <EmojiCounter pic="Love" />
+    <EmojiCounter pic="Happy" />
+    <EmojiCounter pic="Like" /> */}
+    <MoodWeatherWidget pic="Sunny" />
+    <MoodWeatherWidget pic="Rainy" />
+    <MoodWeatherWidget pic="Cloudy" />
   </React.StrictMode>
 );
 
